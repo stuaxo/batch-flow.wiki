@@ -17,6 +17,7 @@ Very quick examples
 
 For more examples look at the [http://code.google.com/p/batch-flow/source/browse/doc/README.txt README]
 
-== Blerb ==
+Blerb
+-----
 By providing better integration between the gui and commandline, you Get Things Done more quickly and with less messing around.
 
