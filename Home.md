@@ -9,7 +9,7 @@ Very quick examples
 | Example                                      | command            |
 |----------------------------------------------|--------------------|
 | Add current directory to system path         | ```addpath .```    |
-| Check if current directory is in system path | ```regpath /D``    |
+| Check if current directory is in system path | ```regpath /D```   |
 | Change to directory in clipboard             | ```pcd```          |
 | Copy current directory to clipboard          | ```ccd```          |
 | Save current directory to bookmark 'work'    | ```dirsave work``` |
