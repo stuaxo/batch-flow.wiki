@@ -1,8 +1,10 @@
-=batch.flow=
+batch.flow
+----------
 
 Provides much improved workflow for common Windows commandline tasks.
 
-== Very quick examples ==
+Very quick examples
+-------------------
 
 | Example                                      | command            |
 |----------------------------------------------|--------------------|
